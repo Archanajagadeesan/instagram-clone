@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "start": "json-server db/db.json --host 0.0.0.0 --port 3000",
+    "start": "json-server db/db.json --host 0.0.0.0",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
