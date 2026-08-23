@@ -247,7 +247,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
             text-xs\r
             font-semibold\r
             text-gray-900\r
-          `,children:`See All`})]}),(0,j.jsx)(`div`,{className:`flex flex-col gap-5`,children:t.map(e=>{let t=r.some(t=>Number(t.userId)===Number(_s)&&Number(t.followingId)===Number(e.profileId));return(0,j.jsx)(vs,{user:e,initialFollowing:t},e.id)})})]})}function bs(){return console.log(`APP RENDERED`),(0,j.jsx)(Dn,{children:(0,j.jsxs)(Ht,{children:[(0,j.jsx)(Bt,{path:`/`,element:(0,j.jsxs)(`div`,{className:`min-h-screen w-full bg-white`,children:[(0,j.jsx)(`aside`,{className:`
+          `,children:`See All`})]}),(0,j.jsx)(`div`,{className:`flex flex-col gap-5`,children:t.map(e=>{let t=r.some(t=>Number(t.userId)===Number(_s)&&Number(t.followingId)===Number(e.profileId));return(0,j.jsx)(vs,{user:e,initialFollowing:t},e.id)})})]})}function bs(){return console.log(`APP RENDERED`),(0,j.jsx)(Dn,{basename:`/instagram-clone`,children:(0,j.jsxs)(Ht,{children:[(0,j.jsx)(Bt,{path:`/`,element:(0,j.jsxs)(`div`,{className:`min-h-screen w-full bg-white`,children:[(0,j.jsx)(`aside`,{className:`
                   hidden
                   md:block
                   fixed
