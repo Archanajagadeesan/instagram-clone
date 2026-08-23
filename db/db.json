@@ -1,0 +1,149 @@
+{
+  "posts": [
+    {
+      "postId": 1,
+      "user": {
+        "userId": 101,
+        "userName": "alex_morgan",
+        "profilePicture": "alex.webp"
+      },
+      "postImage": "post1.webp",
+      "caption": "Chasing sunsets and collecting memories. 🌅✨",
+      "likes": 1248,
+      "comments": 86,
+      "timestamp": "2 hours ago",
+      "id": "-F5Ds-edfB8"
+    },
+    {
+      "postId": 2,
+      "user": {
+        "userId": 102,
+        "userName": "sophia_wilson",
+        "profilePicture": "sophia.webp"
+      },
+      "postImage": "post2.webp",
+      "caption": "Coffee, good music, and a slow morning. ☕🎶",
+      "likes": 936,
+      "comments": 54,
+      "timestamp": "4 hours ago",
+      "id": "zw7Ictiv_co"
+    },
+    {
+      "postId": 3,
+      "user": {
+        "userId": 103,
+        "userName": "daniel_lee",
+        "profilePicture": "daniel.webp"
+      },
+      "postImage": "post3.jpg",
+      "caption": "Sometimes the best adventures are the ones you never planned. 🏔️🌲",
+      "likes": 2187,
+      "comments": 142,
+      "timestamp": "6 hours ago",
+      "id": "N_mKJyJ7akM"
+    },
+    {
+      "postId": 4,
+      "user": {
+        "userId": 104,
+        "userName": "emma_thompson",
+        "profilePicture": "emma.webp"
+      },
+      "postImage": "post4.webp",
+      "caption": "Feeling confident, grateful, and ready for whatever comes next. 🤍",
+      "likes": 3472,
+      "comments": 231,
+      "timestamp": "8 hours ago",
+      "id": "qtgrO5UOnCk"
+    },
+    {
+      "postId": 5,
+      "user": {
+        "userId": 105,
+        "userName": "james_carter",
+        "profilePicture": "james.webp"
+      },
+      "postImage": "post5.jpg",
+      "caption": "Weekend escape into nature. 🌿⛰️ Nothing beats this feeling.",
+      "likes": 1756,
+      "comments": 97,
+      "timestamp": "1 day ago",
+      "id": "JtyF1Ju9C1c"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "101",
+      "userId": 101,
+      "userName": "alex_morgan",
+      "profilePicture": "alex.webp"
+    },
+    {
+      "id": "102",
+      "userId": 102,
+      "userName": "sophia_wilson",
+      "profilePicture": "sophia.webp"
+    },
+    {
+      "id": "103",
+      "userId": 103,
+      "userName": "daniel_lee",
+      "profilePicture": "daniel.webp"
+    },
+    {
+      "id": "104",
+      "userId": 104,
+      "userName": "emma_thompson",
+      "profilePicture": "emma.webp"
+    },
+    {
+      "id": "105",
+      "userId": 105,
+      "userName": "james_carter",
+      "profilePicture": "james.webp"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "102",
+      "profileId": 102,
+      "username": "sophia_wilson",
+      "profilePicture": "sophia.webp"
+    },
+    {
+      "id": "103",
+      "profileId": 103,
+      "username": "daniel_lee",
+      "profilePicture": "daniel.webp"
+    },
+    {
+      "id": "104",
+      "profileId": 104,
+      "username": "emma_thompson",
+      "profilePicture": "emma.webp"
+    },
+    {
+      "id": "105",
+      "profileId": 105,
+      "username": "james_carter",
+      "profilePicture": "james.webp"
+    }
+  ],
+  "followers": [
+    {
+      "userId": 101,
+      "followingId": 102,
+      "id": "WfhHOOPxU-4"
+    },
+    {
+      "userId": 101,
+      "followingId": 103,
+      "id": "LUbVmvwp8WU"
+    },
+    {
+      "userId": 101,
+      "followingId": 104,
+      "id": "kZ4aJCNQpYw"
+    }
+  ]
+}
