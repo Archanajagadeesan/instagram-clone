@@ -12,7 +12,7 @@ function App() {
   console.log("APP RENDERED");
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/instagram-clone">
 
       <Routes>
 

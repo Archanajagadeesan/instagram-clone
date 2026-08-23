@@ -129,21 +129,6 @@
       "profilePicture": "james.webp"
     }
   ],
-  "followers": [
-    {
-      "userId": 101,
-      "followingId": 102,
-      "id": "WfhHOOPxU-4"
-    },
-    {
-      "userId": 101,
-      "followingId": 103,
-      "id": "LUbVmvwp8WU"
-    },
-    {
-      "userId": 101,
-      "followingId": 104,
-      "id": "kZ4aJCNQpYw"
-    }
-  ]
+  "followers": [],
+  "$schema": "./node_modules/json-server/schema.json"
 }
